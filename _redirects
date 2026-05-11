@@ -1,0 +1,3 @@
+# Cloudflare Pages 重定向规则
+# 如果需要 SPA 路由，取消下面的注释
+# /* /index.html 200
